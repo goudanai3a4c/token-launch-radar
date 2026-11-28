@@ -26,6 +26,8 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
 th{font:600 11.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);cursor:pointer;user-select:none}
 th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+td:nth-child(2){white-space:normal;min-width:220px}
+.slug{word-break:break-word}
 tbody tr{cursor:pointer}
 tbody tr:hover{background:var(--panel2)}
 td.num,th.num{font-family:var(--mono);font-size:13.5px}
